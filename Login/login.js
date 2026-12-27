@@ -297,7 +297,7 @@ loginForm.addEventListener('submit', (e) => {
     // Redirigir después de 1.5 segundos
     setTimeout(() => {
         // Cambia 'index.html' por la URL de tu página principal
-        window.location.href = 'index.html';
+        window.location.href = '../index.html';
     }, 1500);
 });
 
@@ -370,7 +370,7 @@ registerForm.addEventListener('submit', (e) => {
         saveSession(user);
         
         setTimeout(() => {
-            window.location.href = 'index.html';
+            window.location.href = '../index.html';
         }, 1500);
         
     } catch (error) {
